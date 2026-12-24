@@ -1,0 +1,33 @@
+{
+  "name": "Min SideStore Kilde",
+  "subtitle": "Automatiske opdateringer fra GitHub Releases",
+  "description": "Personligt SideStore/AltStore apps.json-feed, opdateret automatisk via GitHub Actions.",
+  "identifier": "dk.local.sidestore.source",
+  "tintColor": "#0A84FF",
+  "apps": [
+    {
+      "repo": "LiveContainer/LiveContainer",
+      "assetName": "LiveContainer+SideStore.ipa",
+      "name": "LiveContainer + SideStore",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Kør ubegrænsede iOS-apps uden 3-app-grænse",
+      "localizedDescription": "LiveContainer kombineret med SideStore i én app-slot.",
+      "tintColor": "#5E5CE6",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/MultitaskSupport/icon.png",
+      "category": "utilities"
+    },
+    {
+      "repo": "SideStore/SideStore",
+      "assetName": "SideStore.ipa",
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "Installér og forny apps direkte på iPhone",
+      "localizedDescription": "Open-source iOS app store og signeringsværktøj uden behov for computer efter første opsætning.",
+      "tintColor": "#0A84FF",
+      "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/SideStore/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "category": "utilities"
+    }
+  ]
+}
